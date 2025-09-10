@@ -1,0 +1,402 @@
+[
+  {
+    "url": "https://example.com/property/1",
+    "text": "3-bed, 3-bath for rent in Denver, CO (ZIP 48815) listed at $931k. Total area: 2465 sqft."
+  },
+  {
+    "url": "https://example.com/property/2",
+    "text": "3-bed, 2-bath for sale in Miami, FL (ZIP 29366) listed at $199k. Total area: 2339 sqft."
+  },
+  {
+    "url": "https://example.com/property/3",
+    "text": "5-bed, 3-bath for sale in Chicago, IL (ZIP 52570) listed at $380k. Total area: 1190 sqft."
+  },
+  {
+    "url": "https://example.com/property/4",
+    "text": "3-bed, 1-bath for sale in Miami, FL (ZIP 16814) listed at $510k. Total area: 2232 sqft."
+  },
+  {
+    "url": "https://example.com/property/5",
+    "text": "2-bed, 1-bath for sale in New York, NY (ZIP 69735) listed at $655k. Total area: 1213 sqft."
+  },
+  {
+    "url": "https://example.com/property/6",
+    "text": "1-bed, 4-bath for sale in Los Angeles, CA (ZIP 13864) listed at $239k. Total area: 1647 sqft."
+  },
+  {
+    "url": "https://example.com/property/7",
+    "text": "1-bed, 4-bath for sale in Boston, MA (ZIP 11658) listed at $156k. Total area: 997 sqft."
+  },
+  {
+    "url": "https://example.com/property/8",
+    "text": "2-bed, 2-bath for sale in Phoenix, AZ (ZIP 78040) listed at $150k. Total area: 1358 sqft."
+  },
+  {
+    "url": "https://example.com/property/9",
+    "text": "1-bed, 3-bath for rent in New York, NY (ZIP 79531) listed at $578k. Total area: 2932 sqft."
+  },
+  {
+    "url": "https://example.com/property/10",
+    "text": "3-bed, 4-bath for rent in Miami, FL (ZIP 48824) listed at $315k. Total area: 2825 sqft."
+  },
+  {
+    "url": "https://example.com/property/11",
+    "text": "5-bed, 2-bath for sale in Los Angeles, CA (ZIP 18117) listed at $370k. Total area: 3217 sqft."
+  },
+  {
+    "url": "https://example.com/property/12",
+    "text": "5-bed, 2-bath for sale in Chicago, IL (ZIP 31551) listed at $327k. Total area: 2144 sqft."
+  },
+  {
+    "url": "https://example.com/property/13",
+    "text": "2-bed, 3-bath for rent in Boston, MA (ZIP 89665) listed at $874k. Total area: 2031 sqft."
+  },
+  {
+    "url": "https://example.com/property/14",
+    "text": "3-bed, 1-bath for sale in Los Angeles, CA (ZIP 97268) listed at $230k. Total area: 3313 sqft."
+  },
+  {
+    "url": "https://example.com/property/15",
+    "text": "1-bed, 4-bath for sale in Seattle, WA (ZIP 66711) listed at $704k. Total area: 2950 sqft."
+  },
+  {
+    "url": "https://example.com/property/16",
+    "text": "3-bed, 3-bath for rent in Miami, FL (ZIP 21073) listed at $524k. Total area: 1639 sqft."
+  },
+  {
+    "url": "https://example.com/property/17",
+    "text": "5-bed, 4-bath for sale in Denver, CO (ZIP 13208) listed at $191k. Total area: 666 sqft."
+  },
+  {
+    "url": "https://example.com/property/18",
+    "text": "1-bed, 4-bath for sale in New York, NY (ZIP 87905) listed at $435k. Total area: 3475 sqft."
+  },
+  {
+    "url": "https://example.com/property/19",
+    "text": "4-bed, 4-bath for rent in Seattle, WA (ZIP 95507) listed at $736k. Total area: 2347 sqft."
+  },
+  {
+    "url": "https://example.com/property/20",
+    "text": "2-bed, 4-bath for sale in Seattle, WA (ZIP 66147) listed at $675k. Total area: 3038 sqft."
+  },
+  {
+    "url": "https://example.com/property/21",
+    "text": "3-bed, 4-bath for sale in Los Angeles, CA (ZIP 87521) listed at $720k. Total area: 3122 sqft."
+  },
+  {
+    "url": "https://example.com/property/22",
+    "text": "1-bed, 2-bath for rent in Miami, FL (ZIP 65104) listed at $776k. Total area: 1446 sqft."
+  },
+  {
+    "url": "https://example.com/property/23",
+    "text": "2-bed, 3-bath for rent in Los Angeles, CA (ZIP 52527) listed at $408k. Total area: 841 sqft."
+  },
+  {
+    "url": "https://example.com/property/24",
+    "text": "1-bed, 4-bath for rent in Boston, MA (ZIP 32728) listed at $907k. Total area: 3816 sqft."
+  },
+  {
+    "url": "https://example.com/property/25",
+    "text": "4-bed, 1-bath for sale in Austin, TX (ZIP 89915) listed at $729k. Total area: 3575 sqft."
+  },
+  {
+    "url": "https://example.com/property/26",
+    "text": "5-bed, 2-bath for sale in New York, NY (ZIP 88380) listed at $622k. Total area: 2761 sqft."
+  },
+  {
+    "url": "https://example.com/property/27",
+    "text": "5-bed, 1-bath for sale in Miami, FL (ZIP 27955) listed at $387k. Total area: 3280 sqft."
+  },
+  {
+    "url": "https://example.com/property/28",
+    "text": "5-bed, 3-bath for sale in Chicago, IL (ZIP 17610) listed at $701k. Total area: 3865 sqft."
+  },
+  {
+    "url": "https://example.com/property/29",
+    "text": "1-bed, 3-bath for rent in Los Angeles, CA (ZIP 58851) listed at $877k. Total area: 681 sqft."
+  },
+  {
+    "url": "https://example.com/property/30",
+    "text": "5-bed, 1-bath for sale in Atlanta, GA (ZIP 63023) listed at $292k. Total area: 1416 sqft."
+  },
+  {
+    "url": "https://example.com/property/31",
+    "text": "3-bed, 4-bath for sale in Boston, MA (ZIP 57183) listed at $451k. Total area: 3349 sqft."
+  },
+  {
+    "url": "https://example.com/property/32",
+    "text": "3-bed, 4-bath for sale in Denver, CO (ZIP 70230) listed at $463k. Total area: 1715 sqft."
+  },
+  {
+    "url": "https://example.com/property/33",
+    "text": "4-bed, 1-bath for rent in Chicago, IL (ZIP 19826) listed at $261k. Total area: 2015 sqft."
+  },
+  {
+    "url": "https://example.com/property/34",
+    "text": "1-bed, 3-bath for rent in Boston, MA (ZIP 40768) listed at $338k. Total area: 2222 sqft."
+  },
+  {
+    "url": "https://example.com/property/35",
+    "text": "5-bed, 4-bath for sale in Denver, CO (ZIP 49839) listed at $602k. Total area: 1950 sqft."
+  },
+  {
+    "url": "https://example.com/property/36",
+    "text": "4-bed, 1-bath for rent in Chicago, IL (ZIP 75094) listed at $187k. Total area: 808 sqft."
+  },
+  {
+    "url": "https://example.com/property/37",
+    "text": "3-bed, 3-bath for sale in New York, NY (ZIP 79855) listed at $182k. Total area: 2880 sqft."
+  },
+  {
+    "url": "https://example.com/property/38",
+    "text": "3-bed, 1-bath for rent in Phoenix, AZ (ZIP 73941) listed at $840k. Total area: 2788 sqft."
+  },
+  {
+    "url": "https://example.com/property/39",
+    "text": "1-bed, 2-bath for rent in Boston, MA (ZIP 68333) listed at $359k. Total area: 2298 sqft."
+  },
+  {
+    "url": "https://example.com/property/40",
+    "text": "5-bed, 1-bath for sale in Chicago, IL (ZIP 79655) listed at $270k. Total area: 2954 sqft."
+  },
+  {
+    "url": "https://example.com/property/41",
+    "text": "3-bed, 2-bath for sale in Seattle, WA (ZIP 97959) listed at $415k. Total area: 988 sqft."
+  },
+  {
+    "url": "https://example.com/property/42",
+    "text": "1-bed, 2-bath for sale in Chicago, IL (ZIP 27596) listed at $255k. Total area: 2265 sqft."
+  },
+  {
+    "url": "https://example.com/property/43",
+    "text": "3-bed, 4-bath for rent in Austin, TX (ZIP 18111) listed at $696k. Total area: 978 sqft."
+  },
+  {
+    "url": "https://example.com/property/44",
+    "text": "3-bed, 4-bath for rent in New York, NY (ZIP 60321) listed at $296k. Total area: 2667 sqft."
+  },
+  {
+    "url": "https://example.com/property/45",
+    "text": "4-bed, 4-bath for rent in Seattle, WA (ZIP 75825) listed at $515k. Total area: 1412 sqft."
+  },
+  {
+    "url": "https://example.com/property/46",
+    "text": "1-bed, 2-bath for rent in Miami, FL (ZIP 40739) listed at $660k. Total area: 1103 sqft."
+  },
+  {
+    "url": "https://example.com/property/47",
+    "text": "1-bed, 2-bath for sale in Boston, MA (ZIP 42366) listed at $397k. Total area: 2843 sqft."
+  },
+  {
+    "url": "https://example.com/property/48",
+    "text": "2-bed, 4-bath for rent in Austin, TX (ZIP 55054) listed at $349k. Total area: 3685 sqft."
+  },
+  {
+    "url": "https://example.com/property/49",
+    "text": "3-bed, 3-bath for rent in Los Angeles, CA (ZIP 28378) listed at $896k. Total area: 1827 sqft."
+  },
+  {
+    "url": "https://example.com/property/50",
+    "text": "3-bed, 3-bath for sale in Chicago, IL (ZIP 26149) listed at $688k. Total area: 751 sqft."
+  },
+  {
+    "url": "https://example.com/property/51",
+    "text": "2-bed, 3-bath for sale in Atlanta, GA (ZIP 45202) listed at $655k. Total area: 2487 sqft."
+  },
+  {
+    "url": "https://example.com/property/52",
+    "text": "2-bed, 4-bath for rent in Austin, TX (ZIP 75568) listed at $763k. Total area: 3068 sqft."
+  },
+  {
+    "url": "https://example.com/property/53",
+    "text": "1-bed, 4-bath for sale in Phoenix, AZ (ZIP 46161) listed at $428k. Total area: 2082 sqft."
+  },
+  {
+    "url": "https://example.com/property/54",
+    "text": "5-bed, 4-bath for sale in New York, NY (ZIP 90538) listed at $385k. Total area: 1804 sqft."
+  },
+  {
+    "url": "https://example.com/property/55",
+    "text": "1-bed, 3-bath for rent in Boston, MA (ZIP 89730) listed at $626k. Total area: 3577 sqft."
+  },
+  {
+    "url": "https://example.com/property/56",
+    "text": "3-bed, 3-bath for sale in Miami, FL (ZIP 38328) listed at $550k. Total area: 1698 sqft."
+  },
+  {
+    "url": "https://example.com/property/57",
+    "text": "4-bed, 1-bath for rent in Phoenix, AZ (ZIP 52070) listed at $164k. Total area: 3800 sqft."
+  },
+  {
+    "url": "https://example.com/property/58",
+    "text": "3-bed, 4-bath for sale in Atlanta, GA (ZIP 19234) listed at $291k. Total area: 3399 sqft."
+  },
+  {
+    "url": "https://example.com/property/59",
+    "text": "4-bed, 1-bath for rent in Austin, TX (ZIP 67318) listed at $315k. Total area: 1670 sqft."
+  },
+  {
+    "url": "https://example.com/property/60",
+    "text": "3-bed, 3-bath for rent in Boston, MA (ZIP 41422) listed at $634k. Total area: 2958 sqft."
+  },
+  {
+    "url": "https://example.com/property/61",
+    "text": "1-bed, 3-bath for rent in New York, NY (ZIP 69277) listed at $823k. Total area: 3255 sqft."
+  },
+  {
+    "url": "https://example.com/property/62",
+    "text": "4-bed, 3-bath for rent in Boston, MA (ZIP 40081) listed at $462k. Total area: 3832 sqft."
+  },
+  {
+    "url": "https://example.com/property/63",
+    "text": "1-bed, 1-bath for rent in Miami, FL (ZIP 58492) listed at $270k. Total area: 724 sqft."
+  },
+  {
+    "url": "https://example.com/property/64",
+    "text": "1-bed, 2-bath for rent in Boston, MA (ZIP 50731) listed at $683k. Total area: 2013 sqft."
+  },
+  {
+    "url": "https://example.com/property/65",
+    "text": "1-bed, 2-bath for sale in New York, NY (ZIP 80554) listed at $659k. Total area: 1444 sqft."
+  },
+  {
+    "url": "https://example.com/property/66",
+    "text": "1-bed, 1-bath for sale in Atlanta, GA (ZIP 72797) listed at $907k. Total area: 1643 sqft."
+  },
+  {
+    "url": "https://example.com/property/67",
+    "text": "4-bed, 3-bath for rent in Los Angeles, CA (ZIP 87658) listed at $950k. Total area: 3244 sqft."
+  },
+  {
+    "url": "https://example.com/property/68",
+    "text": "4-bed, 3-bath for sale in New York, NY (ZIP 33982) listed at $649k. Total area: 1920 sqft."
+  },
+  {
+    "url": "https://example.com/property/69",
+    "text": "2-bed, 1-bath for sale in Boston, MA (ZIP 54373) listed at $423k. Total area: 1394 sqft."
+  },
+  {
+    "url": "https://example.com/property/70",
+    "text": "4-bed, 4-bath for rent in Phoenix, AZ (ZIP 98188) listed at $373k. Total area: 1580 sqft."
+  },
+  {
+    "url": "https://example.com/property/71",
+    "text": "5-bed, 2-bath for sale in Austin, TX (ZIP 99855) listed at $168k. Total area: 2013 sqft."
+  },
+  {
+    "url": "https://example.com/property/72",
+    "text": "4-bed, 2-bath for rent in Phoenix, AZ (ZIP 56499) listed at $360k. Total area: 3684 sqft."
+  },
+  {
+    "url": "https://example.com/property/73",
+    "text": "3-bed, 4-bath for sale in Seattle, WA (ZIP 94118) listed at $392k. Total area: 1566 sqft."
+  },
+  {
+    "url": "https://example.com/property/74",
+    "text": "2-bed, 2-bath for sale in Chicago, IL (ZIP 18375) listed at $662k. Total area: 1325 sqft."
+  },
+  {
+    "url": "https://example.com/property/75",
+    "text": "4-bed, 2-bath for sale in Austin, TX (ZIP 42696) listed at $524k. Total area: 3259 sqft."
+  },
+  {
+    "url": "https://example.com/property/76",
+    "text": "1-bed, 4-bath for sale in Phoenix, AZ (ZIP 70134) listed at $648k. Total area: 1874 sqft."
+  },
+  {
+    "url": "https://example.com/property/77",
+    "text": "5-bed, 3-bath for sale in Chicago, IL (ZIP 27824) listed at $864k. Total area: 1503 sqft."
+  },
+  {
+    "url": "https://example.com/property/78",
+    "text": "4-bed, 4-bath for sale in New York, NY (ZIP 80965) listed at $407k. Total area: 2843 sqft."
+  },
+  {
+    "url": "https://example.com/property/79",
+    "text": "5-bed, 4-bath for sale in Seattle, WA (ZIP 65732) listed at $817k. Total area: 2543 sqft."
+  },
+  {
+    "url": "https://example.com/property/80",
+    "text": "1-bed, 1-bath for sale in Boston, MA (ZIP 45692) listed at $362k. Total area: 2574 sqft."
+  },
+  {
+    "url": "https://example.com/property/81",
+    "text": "1-bed, 2-bath for rent in Austin, TX (ZIP 11324) listed at $732k. Total area: 1088 sqft."
+  },
+  {
+    "url": "https://example.com/property/82",
+    "text": "2-bed, 2-bath for rent in Seattle, WA (ZIP 30282) listed at $516k. Total area: 1205 sqft."
+  },
+  {
+    "url": "https://example.com/property/83",
+    "text": "5-bed, 4-bath for sale in Chicago, IL (ZIP 57831) listed at $700k. Total area: 1205 sqft."
+  },
+  {
+    "url": "https://example.com/property/84",
+    "text": "5-bed, 3-bath for rent in Denver, CO (ZIP 64918) listed at $561k. Total area: 1025 sqft."
+  },
+  {
+    "url": "https://example.com/property/85",
+    "text": "4-bed, 1-bath for sale in Miami, FL (ZIP 38206) listed at $471k. Total area: 3631 sqft."
+  },
+  {
+    "url": "https://example.com/property/86",
+    "text": "2-bed, 2-bath for rent in Miami, FL (ZIP 34365) listed at $323k. Total area: 2868 sqft."
+  },
+  {
+    "url": "https://example.com/property/87",
+    "text": "1-bed, 2-bath for sale in Miami, FL (ZIP 50664) listed at $742k. Total area: 2807 sqft."
+  },
+  {
+    "url": "https://example.com/property/88",
+    "text": "5-bed, 1-bath for sale in Phoenix, AZ (ZIP 90986) listed at $378k. Total area: 3424 sqft."
+  },
+  {
+    "url": "https://example.com/property/89",
+    "text": "5-bed, 2-bath for sale in Los Angeles, CA (ZIP 39594) listed at $553k. Total area: 2738 sqft."
+  },
+  {
+    "url": "https://example.com/property/90",
+    "text": "3-bed, 4-bath for sale in Austin, TX (ZIP 42506) listed at $423k. Total area: 2362 sqft."
+  },
+  {
+    "url": "https://example.com/property/91",
+    "text": "5-bed, 2-bath for rent in Chicago, IL (ZIP 28860) listed at $661k. Total area: 709 sqft."
+  },
+  {
+    "url": "https://example.com/property/92",
+    "text": "3-bed, 3-bath for rent in Los Angeles, CA (ZIP 88461) listed at $465k. Total area: 615 sqft."
+  },
+  {
+    "url": "https://example.com/property/93",
+    "text": "4-bed, 4-bath for sale in Seattle, WA (ZIP 30218) listed at $826k. Total area: 1802 sqft."
+  },
+  {
+    "url": "https://example.com/property/94",
+    "text": "3-bed, 4-bath for rent in Phoenix, AZ (ZIP 14778) listed at $281k. Total area: 2580 sqft."
+  },
+  {
+    "url": "https://example.com/property/95",
+    "text": "5-bed, 1-bath for rent in New York, NY (ZIP 91594) listed at $833k. Total area: 1271 sqft."
+  },
+  {
+    "url": "https://example.com/property/96",
+    "text": "5-bed, 2-bath for sale in Austin, TX (ZIP 64023) listed at $278k. Total area: 3594 sqft."
+  },
+  {
+    "url": "https://example.com/property/97",
+    "text": "5-bed, 1-bath for sale in Phoenix, AZ (ZIP 13296) listed at $713k. Total area: 2069 sqft."
+  },
+  {
+    "url": "https://example.com/property/98",
+    "text": "2-bed, 3-bath for sale in Atlanta, GA (ZIP 70244) listed at $496k. Total area: 2639 sqft."
+  },
+  {
+    "url": "https://example.com/property/99",
+    "text": "3-bed, 4-bath for sale in Denver, CO (ZIP 80443) listed at $421k. Total area: 798 sqft."
+  },
+  {
+    "url": "https://example.com/property/100",
+    "text": "3-bed, 4-bath for sale in Boston, MA (ZIP 50895) listed at $470k. Total area: 3768 sqft."
+  }
+]
